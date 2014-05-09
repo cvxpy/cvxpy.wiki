@@ -40,3 +40,21 @@ If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and ski
 2. Navigate to the top-level of the cloned directory and run
 
         python setup.py install
+
+# Windows
+
+## 64 bit
+
+1) Install Python(x,y) - This will take care of just about ALL the standard dependencies, painlessly. I personally uninstalled my python 2.7 releases that existed beforehand, removed the directory (by renaming it) to get rid of any libs, removed any other python versions from the PATH environment variable, and then installed Python(x,y).
+
+2) Install ECOS (requires the steps I outlined in ifa-ethz/ecos#53)
+
+3) Install cvxpy.
+
+## 32 bit
+
+1) Install the 32bit version of Anaconda: https://store.continuum.io/cshop/anaconda/ 
+2) Install cvxopt using: https://code.google.com/p/pythonxy/downloads/list?can=2&q=cvxopt (This is a 32bit version)
+3) Add "C:\Anaconda\MinGW\bin" to your path
+4) Install ecos: pip install ecos
+5) Install cvxpy: pip install cvxpy
