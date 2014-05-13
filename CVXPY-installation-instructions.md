@@ -13,6 +13,18 @@ CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT
 
 # Mac OS X
 
+1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
+
+Follow the instructions on the [website](https://store.continuum.io/cshop/anaconda/).
+
+2. Install `numpy`, `scipy`, and `CVXOPT` using conda from the command-line
+
+        conda install numpy scipy cvxopt
+
+3. Install `cvxpy` with `pip` from the command-line
+
+        pip install cvxpy
+
 # Ubuntu
 
 1. Install `ATLAS` (needed for `scs`)
