@@ -30,7 +30,11 @@ If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and ski
 3. Install python packages`numpy` and `scipy`
 
         sudo pip install numpy scipy
-
+```
+sudo apt-get install python-numpy python-scipy python-pip
+sudo apt-get install libatlas-base-dev gfortran
+sudo pip install cvxpy
+```
 ## Installing `cvxpy`
 ### `pip` install
     sudo pip install cvxpy
