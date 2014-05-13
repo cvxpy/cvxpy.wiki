@@ -17,7 +17,7 @@ CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT
 
 1. Install `ATLAS` (needed for `scs`)
 
-        sudo apt-get install libatlas-base-dev gfortran
+        sudo apt-get install libatlas-base-dev
 
 2. Install `pip`
 
