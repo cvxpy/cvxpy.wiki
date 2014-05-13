@@ -29,7 +29,7 @@ CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT
 
 4. Install `cvxpy`
 
-    sudo pip install cvxpy
+        sudo pip install cvxpy
 
 # Windows
 
