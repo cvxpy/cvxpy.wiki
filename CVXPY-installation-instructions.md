@@ -35,12 +35,6 @@ If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and ski
 ### `pip` install
     sudo pip install cvxpy
 
-### Install from source
-1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
-2. Navigate to the top-level of the cloned directory and run
-
-        python setup.py install
-
 # Windows
 
 ## 64 bit
@@ -58,3 +52,9 @@ If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and ski
 3. Add "C:\Anaconda\MinGW\bin" to your path
 4. Install ecos: pip install ecos
 5. Install cvxpy: pip install cvxpy
+
+# Install from source
+1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
+2. Navigate to the top-level of the cloned directory and run
+
+        python setup.py install
