@@ -23,7 +23,7 @@ CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT
 
         sudo apt-get install python-pip
 
-3. Install python packages `numpy` and `scipy`
+3. Install Python packages `numpy` and `scipy`
 
         sudo apt-get install python-numpy python-scipy
 
