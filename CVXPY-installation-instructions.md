@@ -1,18 +1,3 @@
-CVXPY has the following dependencies:
-* Python 2.7
-* [setuptools](https://pypi.python.org/pypi/setuptools) >= 1.4
-* [toolz](http://github.com/pytoolz/toolz/)
-* [CVXOPT][1] >= 1.1.6
-* [ECOS][2] >= 1.0.3
-* [SCS][3] >= 1.0.1
-* [NumPy][4] >= 1.7.1
-* [SciPy][5] >= 0.13.2
-
-To test the CVXPY installation, you additionally need
-[Nose](http://nose.readthedocs.org).
-
-CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually.
-
 # Mac OS X
 
 1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
@@ -64,6 +49,21 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 5. Install cvxpy: pip install cvxpy
 
 # Install from source
+CVXPY has the following dependencies:
+* Python 2.7
+* [setuptools](https://pypi.python.org/pypi/setuptools) >= 1.4
+* [toolz](http://github.com/pytoolz/toolz/)
+* [CVXOPT][1] >= 1.1.6
+* [ECOS][2] >= 1.0.3
+* [SCS][3] >= 1.0.1
+* [NumPy][4] >= 1.7.1
+* [SciPy][5] >= 0.13.2
+
+To test the CVXPY installation, you additionally need
+[Nose](http://nose.readthedocs.org).
+
+CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually.
+
 1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
 2. Navigate to the top-level of the cloned directory and run
 
