@@ -14,9 +14,9 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 
 # Ubuntu
 
-1. Install `ATLAS` (needed for `scs`)
+1. Install `ATLAS` and `gfortran` (needed for `scs`)
 
-        sudo apt-get install libatlas-base-dev
+        sudo apt-get install libatlas-base-dev gfortran
 
 2. Install `pip`
 
