@@ -64,6 +64,7 @@ To test the CVXPY installation, you additionally need
 
 CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually.
 
+## Installing CVXPY
 1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
 2. Navigate to the top-level of the cloned directory and run
 
