@@ -1,15 +1,17 @@
 CVXPY has the following dependencies:
 * Python 2.7
 * [setuptools](https://pypi.python.org/pypi/setuptools) >= 1.4
+* [toolz](http://github.com/pytoolz/toolz/)
 * [CVXOPT](http://abel.ee.ucla.edu/cvxopt/) >= 1.1.6
 * [ECOS](http://github.com/ifa-ethz/ecos) >= 1.0.3
+* [SCS](http://github.com/cvxgrp/scs) >= 1.0.1
 * [NumPy](http://www.numpy.org/) >= 1.7.1
 * [SciPy](http://www.scipy.org/) >= 0.13.2
 
 To test the CVXPY installation, you additionally need
 [Nose](http://nose.readthedocs.org).
 
-CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT](http://abel.ee.ucla.edu/cvxopt/). [NumPy](http://www.numpy.org/) and [SciPy](http://www.scipy.org/) will need to be installed manually.
+CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos), [CVXOPT](http://abel.ee.ucla.edu/cvxopt/), [SCS](http://github.com/cvxgrp/scs), and [toolz](http://github.com/pytoolz/toolz/). [NumPy](http://www.numpy.org/) and [SciPy](http://www.scipy.org/) will need to be installed manually.
 
 # Mac OS X
 
