@@ -16,12 +16,12 @@ CVXPY automatically installs [ECOS](http://github.com/ifa-ethz/ecos) and [CVXOPT
 # Ubuntu
 
 ## Installing `numpy` and `scipy`
-If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and skip the corresponding steps. However, be sure that `numpy` and `scipy` were installed using `pip` and not `apt-get`, or you may experience `PYTHONPATH` errors.
+If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and skip the corresponding steps.
 
 
-1. Install `gfortran` (needed for `scipy`)
+1. Install `ATLAS` and `gfortran` (needed for `scs`)
 
-        sudo apt-get install gfortran
+        sudo apt-get install libatlas-base-dev gfortran
 
 2. Install `pip`
 
@@ -29,12 +29,8 @@ If you already have any of `numpy`, `scipy` or `pip` installed, go ahead and ski
 
 3. Install python packages`numpy` and `scipy`
 
-        sudo pip install numpy scipy
-```
-sudo apt-get install python-numpy python-scipy python-pip
-sudo apt-get install libatlas-base-dev gfortran
-sudo pip install cvxpy
-```
+        sudo apt-get install python-numpy python-scipy python-pip
+
 ## Installing `cvxpy`
 ### `pip` install
     sudo pip install cvxpy
