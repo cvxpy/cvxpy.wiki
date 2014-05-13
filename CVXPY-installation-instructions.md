@@ -68,3 +68,9 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 2. Navigate to the top-level of the cloned directory and run
 
         python setup.py install
+
+[1]: http://abel.ee.ucla.edu/cvxopt/
+[2]: http://github.com/ifa-ethz/ecos
+[3]: http://github.com/cvxgrp/scs
+[4]: http://www.numpy.org/
+[5]: http://www.scipy.org/
