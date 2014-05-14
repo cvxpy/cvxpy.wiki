@@ -1,6 +1,4 @@
-# Installing CVXPY
-
-## Mac OS X
+# Mac OS X
 
 1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
 
@@ -14,7 +12,7 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 
         pip install cvxpy
 
-## Ubuntu
+# Ubuntu
 
 1. Install `ATLAS` and `gfortran` (needed for `scs`)
 
@@ -32,9 +30,9 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 
         sudo pip install cvxpy
 
-## Windows
+# Windows
 
-### 64 bit
+## 64 bit
 
 1. Install Python(x,y) - This will take care of just about ALL the standard dependencies, painlessly. I personally uninstalled my python 2.7 releases that existed beforehand, removed the directory (by renaming it) to get rid of any libs, removed any other python versions from the PATH environment variable, and then installed Python(x,y).
 
@@ -42,7 +40,7 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 
 3. Install cvxpy.
 
-### 32 bit
+## 32 bit
 
 1. Install the 32bit version of Anaconda: https://store.continuum.io/cshop/anaconda/ 
 2. Install cvxopt using: https://code.google.com/p/pythonxy/downloads/list?can=2&q=cvxopt (This is a 32bit version)
@@ -50,7 +48,7 @@ Follow the instructions on the [website](https://store.continuum.io/cshop/anacon
 4. Install ecos: pip install ecos
 5. Install cvxpy: pip install cvxpy
 
-## Install from source
+# Install from source
 CVXPY has the following dependencies:
 * Python 2.7
 * [setuptools](https://pypi.python.org/pypi/setuptools) >= 1.4
@@ -64,8 +62,9 @@ CVXPY has the following dependencies:
 To test the CVXPY installation, you additionally need
 [Nose](http://nose.readthedocs.org).
 
-CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually. Once you've installed [NumPy][4] and [SciPy][5], installing CVXPY from source is simple:
+CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually.
 
+## Installing CVXPY
 1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
 2. Navigate to the top-level of the cloned directory and run
 
