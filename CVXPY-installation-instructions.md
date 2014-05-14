@@ -34,6 +34,9 @@
 
         sudo pip install cvxpy
 
+# Debian
+As of 2014-05-14 the debian wheezy repositories do **not** meet the minimum cvxpy requirements. If on jessie or sid, the installation is the same as above.
+
 # Windows
 
 ## 64 bit
