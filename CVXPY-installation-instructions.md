@@ -2,11 +2,11 @@
 
 1. Install the Command Line Tools for Xcode
 
-Download from the [Apple developer site](http://developer.apple.com/downloads).
+   Download from the [Apple developer site](http://developer.apple.com/downloads).
 
 2. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
 
-Follow the instructions on the [website](https://store.continuum.io/cshop/anaconda/).
+   Follow the instructions on the [website](https://store.continuum.io/cshop/anaconda/).
 
 3. Install `numpy` and `scipy` using conda from the command-line
 
