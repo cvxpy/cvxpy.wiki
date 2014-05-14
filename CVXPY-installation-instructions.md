@@ -62,9 +62,8 @@ CVXPY has the following dependencies:
 To test the CVXPY installation, you additionally need
 [Nose](http://nose.readthedocs.org).
 
-CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually.
+CVXPY automatically installs [ECOS][2], [CVXOPT][1], [SCS][3], and [toolz](http://github.com/pytoolz/toolz/). [NumPy][4] and [SciPy][5] will need to be installed manually. Once you've installed [NumPy][4] and [SciPy][5], installing CVXPY from source is simple:
 
-## Installing CVXPY
 1. Clone the CVXPY repository [here](https://github.com/cvxgrp/cvxpy).
 2. Navigate to the top-level of the cloned directory and run
 
