@@ -4,9 +4,9 @@
 
 Follow the instructions on the [website](https://store.continuum.io/cshop/anaconda/).
 
-2. Install `numpy`, `scipy`, and `CVXOPT` using conda from the command-line
+2. Install `numpy` and `scipy` using conda from the command-line
 
-        conda install numpy scipy cvxopt
+        conda install numpy scipy
 
 3. Install `cvxpy` with `pip` from the command-line
 
