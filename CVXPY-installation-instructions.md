@@ -7,7 +7,7 @@ As of 2014-05-14 the debian wheezy repositories do **not** meet the minimum cvxp
 
 1. Install Python(x,y) - This will take care of just about ALL the standard dependencies, painlessly. I personally uninstalled my python 2.7 releases that existed beforehand, removed the directory (by renaming it) to get rid of any libs, removed any other python versions from the PATH environment variable, and then installed Python(x,y).
 
-2. Install ECOS (requires the steps I outlined in ifa-ethz/ecos#53)
+2. Install ECOS (requires the steps outlined in https://github.com/ifa-ethz/ecos/issues/53)
 ```
 pip install ecos
 ```
