@@ -11,6 +11,7 @@ As of 2014-05-14 the debian wheezy repositories do **not** meet the minimum cvxp
 ```
 pip install ecos
 ```
+
 3. Install cvxpy.
 ```
 pip install cvxpy
