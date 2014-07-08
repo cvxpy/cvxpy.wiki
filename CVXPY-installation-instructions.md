@@ -21,7 +21,7 @@ The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these
   sudo apt-get install libatlas-base-dev gfortran
   ```
 
-5. Export ATLAS location so SCS can find it.
+5. Export the location of the ATLAS library so SCS can find it.
 
   ```
   export ATLAS="/usr/lib/atlas-base/libatlas.so"
