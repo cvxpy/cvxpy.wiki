@@ -27,7 +27,7 @@ The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these
   export ATLAS="/usr/lib/atlas-base/libatlas.so"
   ```
 
-6. Install CVXPY
+6. Install CVXPY.
 
   ```
   pip install cvxpy
