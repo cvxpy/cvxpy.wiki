@@ -1,3 +1,29 @@
+# Ubuntu 12.04
+
+The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these instructions to install CVXPY:
+
+1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
+2. Create a new conda environment for CVXPY.
+```
+conda create -n cvxpy-env python=2.7 numpy=1.8 scipy=0.14 cvxopt pip nose
+```
+3. Switch into the new conda environment.
+```
+source activate cvxpy-env
+```
+4. Install ATLAS and gfortran (needed for SCS).
+```
+sudo apt-get install libatlas-base-dev gfortran
+```
+5. Export ATLAS location so SCS can find it.
+```
+export ATLAS="/usr/lib/atlas-base/libatlas.so"
+```
+6. Install CVXPY
+```
+pip install cvxpy
+```
+
 # Debian
 As of 2014-05-14 the debian wheezy repositories do **not** meet the minimum cvxpy requirements. If on jessie or sid, the installation is the same as above.
 
