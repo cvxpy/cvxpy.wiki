@@ -5,9 +5,9 @@ The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these
 1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
 2. Create a new conda environment for CVXPY.
 
-```
-conda create -n cvxpy-env python=2.7 numpy=1.8 scipy=0.14 cvxopt pip nose
-```
+...```
+...conda create -n cvxpy-env python=2.7 numpy=1.8 scipy=0.14 cvxopt pip nose
+...```
 
 3. Switch into the new conda environment.
 ```
