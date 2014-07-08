@@ -2,7 +2,7 @@
 
 The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these instructions to install CVXPY:
 
-1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/)
+1. Install [Anaconda](https://store.continuum.io/cshop/anaconda/). Follow the instructions on the web page.
 2. Create a new conda environment for CVXPY.
 
   ```
