@@ -8,8 +8,8 @@ The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these
 ```
 conda create -n cvxpy-env python=2.7 numpy=1.8 scipy=0.14 cvxopt pip nose
 ```
-3. Switch into the new conda environment.
 
+3. Switch into the new conda environment.
 ```
 source activate cvxpy-env
 ```
