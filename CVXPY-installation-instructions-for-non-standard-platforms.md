@@ -1,3 +1,5 @@
+# These instructions are only for non-standard platforms! See [cvxpy.org](http://www.cvxpy.org/en/latest/install/index.html) for the main instructions.
+
 # Ubuntu 12.04
 
 The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these instructions to install CVXPY:
