@@ -1,4 +1,4 @@
-# These instructions are only for non-standard platforms! See [cvxpy.org](http://www.cvxpy.org/en/latest/install/index.html) for the main instructions.
+*These instructions are only for non-standard platforms! See [cvxpy.org](http://www.cvxpy.org/en/latest/install/index.html) for the main instructions.*
 
 # Ubuntu 12.04
 
