@@ -38,6 +38,22 @@ The SciPy available through apt-get is out of date on Ubuntu 12.04. Follow these
 # Debian
 As of 2014-05-14 the debian wheezy repositories do **not** meet the minimum cvxpy requirements. If on jessie or sid, the installation is the same as above.
 
+# Archlinux
+
+A
+
+```
+  pip install cvxpy
+```
+
+will download and install appropriate solvers and finish the installation. If you do not have / want root access, you can issue
+
+```
+  pip install --user cvxpy
+```
+
+in the user's temrinal.
+
 # Windows
 
 ## 64 bit
